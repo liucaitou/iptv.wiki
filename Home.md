@@ -31,8 +31,8 @@ http://cctv.com/live/cctv2.m3u8
 * EPG：电子节目菜单，这个通俗的说就是你看IPTV，显示每个时间段的节目单。
 * group-title：频道组的标题
 * tvg-logo：频道徽标名称（来自内部数据库）或将用作频道徽标的图像的 URL
-* tvg-name：来自 EPG 的频道名称，应等于 XMLTV 中“display-name”标签的值
-* tvg-id：XMLTV 频道 ID。当同一频道同时指定 tvg-id 和 tvg-name 时，将使用 tvg-id
+* tvg-name：来自 EPG 的频道名称，应等于 XMLTV 中“display-name”标签的值。
+* tvg-id：XMLTV 频道 ID。当同一频道同时指定 tvg-id 和 tvg-name 时，将使用 tvg-id。如果没有配置 tvg-id 和 tvg-name，EPG会找最后的电视台名称来匹配，就是最后这个“CCTV1”
 * tvg-shift：EPG 的小时数变化
 
 # 引用
